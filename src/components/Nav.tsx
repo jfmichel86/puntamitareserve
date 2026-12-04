@@ -28,6 +28,27 @@ export default function Nav() {
   const searchRef = useRef<HTMLDivElement>(null)
   const searchInputRef = useRef<HTMLInputElement>(null)
 
+  // Top contact bar (rentals email + WhatsApp), same as Beyond Traveling's.
+  // It sits in the normal page flow above the fixed nav and scrolls away;
+  // the nav starts just below it (CSS: .nav { top: 36px } on desktop) and
+  // slides up to the very top as the bar leaves the screen. On phones the
+  // bar is hidden (offsetHeight 0), so the nav stays at the top.
+  const topbarRef = useRef<HTMLDivElement>(null)
+  const navRef = useRef<HTMLElement>(null)
+  useEffect(() => {
+    const place = () => {
+      const h = topbarRef.current?.offsetHeight || 0
+      if (navRef.current) navRef.current.style.top = `${Math.max(0, h - window.scrollY)}px`
+    }
+    place()
+    window.addEventListener('scroll', place, { passive: true })
+    window.addEventListener('resize', place)
+    return () => {
+      window.removeEventListener('scroll', place)
+      window.removeEventListener('resize', place)
+    }
+  }, [])
+
   useEffect(() => {
     if (alwaysDark) return
     const handleScroll = () => setScrolled(window.scrollY > 60)
@@ -190,7 +211,27 @@ export default function Nav() {
     pathname === '/experiences' || pathname.startsWith('/journal') || pathname === '/about'
 
   return (
-    <nav className={`nav${isDark ? ' nav--dark' : ''}${scrolled ? ' nav--scrolled' : ''}${searchOpen ? ' nav--search-open' : ''}`}>
+    <>
+    <div className="topbar" ref={topbarRef}>
+      <div className="topbar-inner">
+        <a href="mailto:rentals@mexicanreserve.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.6} aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+          <span><span className="topbar-label">Rentals:</span> rentals@mexicanreserve.com</span>
+        </a>
+        <span className="topbar-sep" aria-hidden="true" />
+        <a href="https://wa.me/523224341968?text=Hi%2C%20I%27d%20like%20to%20start%20planning%20my%20stay" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+            <path d="M11.999 2C6.477 2 2 6.477 2 12c0 1.89.525 3.659 1.438 5.168L2 22l4.985-1.402A9.96 9.96 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 11.999 2z" fillOpacity="0" stroke="currentColor" strokeWidth={1.6} />
+          </svg>
+          +52 322 434 1968
+        </a>
+      </div>
+    </div>
+    <nav ref={navRef} className={`nav${isDark ? ' nav--dark' : ''}${scrolled ? ' nav--scrolled' : ''}${searchOpen ? ' nav--search-open' : ''}`}>
       <Link href="/" className="nav-logo" onClick={closeMenu}>
         <Logo />
       </Link>
@@ -324,7 +365,7 @@ export default function Nav() {
               ref={searchInputRef}
               type="text"
               className="nav-search-input"
-              placeholder="Search villas or destinations…"
+              placeholder="Search properties or destinations…"
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               onKeyDown={(e) => { if (e.key === 'Escape') setSearchOpen(false) }}
@@ -459,5 +500,6 @@ export default function Nav() {
         <Link href="/contact" onClick={closeMenu} className="mobile-drawer-cta">Inquire</Link>
       </div>
     </nav>
+    </>
   )
 }
