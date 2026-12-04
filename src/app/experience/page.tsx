@@ -34,7 +34,7 @@ const CARDS = [
   {
     href: '/journal',
     title: 'The Journal',
-    text: 'Destination guides, villa stories, and planning advice from our team on the ground in Mexico.',
+    text: 'Destination guides, property spotlights, and planning advice from our team on the ground in Mexico.',
   },
   {
     href: '/about',

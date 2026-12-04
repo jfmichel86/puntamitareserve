@@ -21,7 +21,7 @@ const PILLARS = [
   },
   {
     title: 'Properties You Won’t Find Elsewhere',
-    body: 'Some of Mexico’s finest private villas are never listed publicly — available only through Mexican Reserve.',
+    body: 'Some of Mexico’s finest private properties are never listed publicly — available only through Mexican Reserve.',
     icon: (
       <svg viewBox="0 0 24 24">
         <circle cx="7" cy="15" r="4" />

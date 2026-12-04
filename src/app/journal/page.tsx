@@ -9,7 +9,7 @@ export const revalidate = 60
 
 export const metadata: Metadata = {
   title: 'The Journal',
-  description: 'Destination guides, villa stories, and planning advice from Mexican Reserve — written for travelers choosing where to stay in Mexico.',
+  description: 'Destination guides, property spotlights, and planning advice from Mexican Reserve — written for travelers choosing where to stay in Mexico.',
   alternates: { canonical: 'https://www.mexicanreserve.com/journal' },
 }
 
@@ -29,7 +29,7 @@ export default async function JournalPage() {
         <section className="pg-header">
           <p className="pg-eyebrow">The Journal</p>
           <h1 className="pg-title">Stories &amp; <em>Guides</em></h1>
-          <p className="pg-sub">Destination guides, villa stories, and planning advice from our team on the ground in Mexico.</p>
+          <p className="pg-sub">Destination guides, property spotlights, and planning advice from our team on the ground in Mexico.</p>
         </section>
       )}
 

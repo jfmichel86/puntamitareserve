@@ -241,7 +241,7 @@ export default async function CommunitiesPage({
             <div className="bottom-cta-btns">
               <Link href="/villas?destination=punta-mita" className="bottom-cta-btn bcb-primary">
                 <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
-                Browse all Punta Mita villas
+                Browse all Punta Mita properties
               </Link>
               <Link href="/contact" className="bottom-cta-btn bcb-secondary">
                 <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" /><polyline points="22,6 12,13 2,6" /></svg>

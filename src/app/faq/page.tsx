@@ -4,7 +4,7 @@ import FaqAccordion from '@/components/FaqAccordion'
 
 export const metadata: Metadata = {
   title: 'Frequently Asked Questions',
-  description: 'Answers to common questions about booking, staying, and getting the most out of a Mexican Reserve villa.',
+  description: 'Answers to common questions about booking, staying, and getting the most out of a Mexican Reserve property.',
   alternates: { canonical: 'https://www.mexicanreserve.com/faq' },
 }
 
@@ -20,7 +20,7 @@ const faqJsonLd = {
   '@type': 'FAQPage',
   mainEntity: [
     {
-      q: 'How do I book a villa?',
+      q: 'How do I book a property?',
       a: "Reach out through our contact page, WhatsApp, or email with your dates and group size, and our team will confirm availability and rates. A reservation is considered confirmed once we've issued written confirmation and received your deposit — browsing this site doesn't place a hold on a property.",
     },
     {
@@ -41,11 +41,11 @@ const faqJsonLd = {
     },
     {
       q: 'Is there a minimum number of nights?',
-      a: "Minimum stays vary by property and by season — you'll see the exact minimum for your dates on each villa's page when you check rates.",
+      a: "Minimum stays vary by property and by season — you'll see the exact minimum for your dates on each property's page when you check rates.",
     },
     {
-      q: 'Does the villa come with staff?',
-      a: "Most of our villas include some level of staff — housekeeping, a chef, or property management — and the exact team included varies by property. Each villa's page lists exactly who's included.",
+      q: 'Does the property come with staff?',
+      a: "Most of our properties include some level of staff — housekeeping, a chef, or property management — and the exact team included varies by property. Each property's page lists exactly who's included.",
     },
     {
       q: 'Can we bring pets?',
@@ -57,7 +57,7 @@ const faqJsonLd = {
     },
     {
       q: 'Do I get access to Punta Mita’s beach clubs?',
-      a: "Almost every villa in our portfolio carries a Golf (Premier) Membership, which includes access to all five of Punta Mita's Residents' Beach Clubs — Pacífico, Sea Breeze, Kupuri, Sufi Ocean Club, and El Surf Club — plus both golf courses and other resort amenities. A small number of properties carry a Sport Membership instead, which includes the beach clubs but not golf. Your villa's page will confirm which one applies.",
+      a: "Almost every property in our portfolio carries a Golf (Premier) Membership, which includes access to all five of Punta Mita's Residents' Beach Clubs — Pacífico, Sea Breeze, Kupuri, Sufi Ocean Club, and El Surf Club — plus both golf courses and other resort amenities. A small number of properties carry a Sport Membership instead, which includes the beach clubs but not golf. Your property's page will confirm which one applies.",
     },
     {
       q: 'Is beach club access free for renters?',
@@ -96,7 +96,7 @@ export default function FaqPage() {
             groupId="booking"
             items={[
               {
-                q: 'How do I book a villa?',
+                q: 'How do I book a property?',
                 a: (
                   <p>
                     Reach out through our <Link href="/contact">contact page</Link>, WhatsApp, or email with your
@@ -154,16 +154,16 @@ export default function FaqPage() {
                 a: (
                   <p>
                     Minimum stays vary by property and by season — you&rsquo;ll see the exact minimum for your dates
-                    on each villa&rsquo;s page when you check rates.
+                    on each property&rsquo;s page when you check rates.
                   </p>
                 ),
               },
               {
-                q: 'Does the villa come with staff?',
+                q: 'Does the property come with staff?',
                 a: (
                   <p>
-                    Most of our villas include some level of staff — housekeeping, a chef, or property management —
-                    and the exact team included varies by property. Each villa&rsquo;s page lists exactly who&rsquo;s
+                    Most of our properties include some level of staff — housekeeping, a chef, or property management —
+                    and the exact team included varies by property. Each property&rsquo;s page lists exactly who&rsquo;s
                     included.
                   </p>
                 ),
@@ -205,11 +205,11 @@ export default function FaqPage() {
                 q: 'Do I get access to Punta Mita’s beach clubs?',
                 a: (
                   <p>
-                    Almost every villa in our portfolio carries a Golf (Premier) Membership, which includes access to
+                    Almost every property in our portfolio carries a Golf (Premier) Membership, which includes access to
                     all five of Punta Mita&rsquo;s Residents&rsquo; Beach Clubs — Pacífico, Sea Breeze, Kupuri, Sufi
                     Ocean Club, and El Surf Club — plus both golf courses and other resort amenities. A small number
                     of properties carry a Sport Membership instead, which includes the beach clubs but not golf. Your
-                    villa&rsquo;s page will confirm which one applies.
+                    property&rsquo;s page will confirm which one applies.
                   </p>
                 ),
               },

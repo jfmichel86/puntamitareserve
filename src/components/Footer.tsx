@@ -15,7 +15,7 @@ export default function Footer() {
               replaced a 6-line paragraph opening "Mexico, reserved for the
               few", which read as ultra-exclusive for a price-comparing
               family audience. */}
-          <p className="ft-tagline">Exceptional villas across Mexico, personally chosen.</p>
+          <p className="ft-tagline">Exceptional properties across Mexico, personally chosen.</p>
           <div className="ft-social">
             <a href="https://www.instagram.com/luxuryrentalspuntamita/" target="_blank" rel="noopener" aria-label="Instagram">
               <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>

@@ -117,8 +117,8 @@ export default async function JournalArticlePage({ params }: { params: Promise<P
       {post.relatedProperties && post.relatedProperties.length > 0 && (
         <div className="legal-wrap journal-related-wrap">
           <div className="detail-section">
-            <span className="sec-label">Related Villas</span>
-            <h2 className="sec-title">Villas You Might Love</h2>
+            <span className="sec-label">Related Properties</span>
+            <h2 className="sec-title">Properties You Might Love</h2>
             <div className="properties-grid">
               {post.relatedProperties.map((p) => <PropertyCard key={p._id} property={p} />)}
             </div>

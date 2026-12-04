@@ -66,7 +66,7 @@ export default async function AboutUs() {
           and this one didn't. */}
       <div className="dest-why reveal">
         <span className="dest-why-eyebrow">Why Mexican Reserve</span>
-        <p className="dest-why-headline">An exceptional collection across Mexico, represented by one team — every villa personally vetted, every stay booked direct.</p>
+        <p className="dest-why-headline">An exceptional collection across Mexico, represented by one team — every property personally vetted, every stay booked direct.</p>
         <span className="dest-why-rule" />
         <p className="dest-why-support">Currently Punta Mita, Punta de Mita, and Puerto Vallarta, with more destinations on the way. Every stay is booked directly with us rather than through a listing platform — so there&rsquo;s always a real person, not a platform, on the other end of your reservation.</p>
       </div>

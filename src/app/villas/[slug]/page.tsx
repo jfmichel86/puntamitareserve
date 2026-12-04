@@ -533,7 +533,7 @@ export default async function PropertyDetailPage({ params }: { params: Promise<P
             </a>
             <Link href="/villas" className="bottom-cta-btn bcb-secondary">
               <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              Browse all villas
+              Browse all properties
             </Link>
           </div>
         </div>

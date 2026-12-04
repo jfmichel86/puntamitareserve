@@ -91,7 +91,7 @@ export default async function SimilarProperties({ property }: { property: Proper
           <h2 className="s-title">Similar {destDisplayLabel} Properties</h2>
         </div>
         <Link href="/villas" className="similar-view-all">
-          Browse all villas
+          Browse all properties
           <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
         </Link>
       </div>

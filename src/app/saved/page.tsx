@@ -18,7 +18,7 @@ export async function generateMetadata({
   searchParams: Promise<{ props?: string }>
 }): Promise<Metadata> {
   const title = 'Your Wishlist'
-  const description = 'Compare your saved Punta Mita villas side by side — rates, amenities, and details in one place.'
+  const description = 'Compare your saved Punta Mita properties side by side — rates, amenities, and details in one place.'
 
   // The "Share wishlist" button (SavedClient.tsx) puts the saved slugs right
   // in the URL as ?props=slug-a,slug-b,slug-c — that's what turns this from

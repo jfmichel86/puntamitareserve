@@ -143,7 +143,7 @@ ${phone ? `<tr><td style="padding:2px 0;">${esc(phone)}</td></tr>` : ''}
 <tr><td class="pad" align="center" style="padding:44px 48px 8px;">
 <div style="${font}font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#7E5A1C;padding-bottom:16px;">Inquiry received</div>
 <h1 style="margin:0;font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;font-size:34px;line-height:1.2;color:#1E3A50;">Thank you, ${esc(firstName)}.</h1>
-<p style="margin:18px 0 0;${font}font-size:15px;line-height:1.75;color:#33363B;">Your inquiry for ${n === 1 ? '1 villa' : `${n} villas`} is with our team, and we&rsquo;ll be in touch within 24 hours. We confirm availability and rates directly with each villa&rsquo;s owner, so some answers can take a little longer. We&rsquo;ll keep you updated as they come in.</p>
+<p style="margin:18px 0 0;${font}font-size:15px;line-height:1.75;color:#33363B;">Your inquiry for ${n === 1 ? '1 property' : `${n} properties`} is with our team, and we&rsquo;ll be in touch within 24 hours. We confirm availability and rates directly with each property&rsquo;s owner, so some answers can take a little longer. We&rsquo;ll keep you updated as they come in.</p>
 </td></tr>
 <tr><td class="pad" style="padding:28px 48px 8px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F8F4EE;border:1px solid #EDE5D4;"><tr><td style="padding:22px 26px;">
@@ -158,7 +158,7 @@ ${phone ? `<tr><td style="padding:2px 0;">${esc(phone)}</td></tr>` : ''}
 </table></td></tr></table></body></html>`
 
   const guestText =
-    `Thank you, ${firstName}.\n\nYour inquiry for ${n === 1 ? '1 villa' : `${n} villas`} is with our team, and we'll be in touch within 24 hours. We confirm availability and rates directly with each villa's owner, so some answers can take a little longer. We'll keep you updated as they come in.\n\n` +
+    `Thank you, ${firstName}.\n\nYour inquiry for ${n === 1 ? '1 property' : `${n} properties`} is with our team, and we'll be in touch within 24 hours. We confirm availability and rates directly with each property's owner, so some answers can take a little longer. We'll keep you updated as they come in.\n\n` +
     `Your trip: ${dates}, ${guests}\n${props.map((p) => `• ${p.title} — ${bedroomsTxt(p.bedrooms)}`).join('\n')}\n\nYour wishlist: ${wishlistUrl}\n\nAnything to add? Simply reply to this email, or message us on WhatsApp: ${WHATSAPP_URL}\n\nMexican Reserve · mexicanreserve.com`
 
   try {

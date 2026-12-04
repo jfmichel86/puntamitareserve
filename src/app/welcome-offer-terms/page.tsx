@@ -38,7 +38,7 @@ export default function WelcomeOfferTermsPage() {
           <h2 className="sec-title">Eligible Properties</h2>
           <p className="legal-body-text">
             The offer applies to select properties in our collection, at our discretion. Our reservations team will
-            confirm whether your chosen villa qualifies when you request your quote.
+            confirm whether your chosen property qualifies when you request your quote.
           </p>
         </div>
 

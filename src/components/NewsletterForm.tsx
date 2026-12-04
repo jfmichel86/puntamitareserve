@@ -141,7 +141,7 @@ export default function NewsletterForm() {
           aria-invalid={status === 'need_consent'}
         />
         <span>
-          Yes, send me emails about new villas and offers. I agree to the{' '}
+          Yes, send me emails about new properties and offers. I agree to the{' '}
           <Link href="/privacy-policy" target="_blank">Privacy Policy</Link> and{' '}
           <Link href="/welcome-offer-terms" target="_blank">Welcome Offer Terms</Link>.
         </span>

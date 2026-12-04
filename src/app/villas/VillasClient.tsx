@@ -859,7 +859,7 @@ export default function VillasClient({ properties }: { properties: Property[] })
           <div className="no-results visible">
             <div className="no-results-icon">🔍</div>
             <p className="no-results-title">No properties match your filters</p>
-            <p className="no-results-sub">Try adjusting your search, or let us help you find the perfect villa.</p>
+            <p className="no-results-sub">Try adjusting your search, or let us help you find the perfect property.</p>
             <div className="no-results-actions">
               <button className="nr-btn-clear" onClick={clearAll}>Clear all filters</button>
               <a className="nr-btn-wa" href="https://wa.me/523224341968?text=Hi%2C%20I%27m%20looking%20for%20a%20rental%20in%20Punta%20Mita%20and%20need%20some%20help" target="_blank" rel="noopener">

@@ -150,15 +150,15 @@ const DESTINATIONS: Record<string, Destination> = {
     // should own the "luxury villa rentals in Punta Mita" search phrase
     // specifically — the homepage stays broader/national on purpose as the
     // brand expands to other destinations.
-    heroTitlePrefix: 'Luxury Villa Rentals in',
-    metaTitle: 'Luxury Villa Rentals in Punta Mita',
+    heroTitlePrefix: 'Luxury Villa & Condo Rentals in',
+    metaTitle: 'Luxury Villa & Condo Rentals in Punta Mita',
     heroSub: 'Villas, houses, estates, and condos across Punta Mita, Mexico, each booked direct with local experts for the best rate and true concierge service.',
     redesigned: true,
     whyStatement: {
       headline: 'A 1,500-acre peninsula inside the gates — home to two Jack Nicklaus Signature golf courses, the Four Seasons, and the St. Regis.',
-      support: 'Every villa in this collection sits inside the gates — private, with the security, service, and amenities that come with it. Guests choose Punta Mita for privacy as much as scenery — quiet, uncrowded beaches and a level of service that’s built into the villas themselves, not added on.',
+      support: 'Every property in this collection sits inside the gates — private, with the security, service, and amenities that come with it. Guests choose Punta Mita for privacy as much as scenery — quiet, uncrowded beaches and a level of service that’s built into the properties themselves, not added on.',
     },
-    findVillaIntro: 'Every villa in this collection sits inside the gates — filtered here by what matters most when choosing where to stay.',
+    findVillaIntro: 'Every property in this collection sits inside the gates — filtered here by what matters most when choosing where to stay.',
     communitiesHref: '/punta-mita/communities',
     insideGroups: [
       {
@@ -241,7 +241,7 @@ const DESTINATIONS: Record<string, Destination> = {
         layout: 'list',
         items: [
           { title: 'Tennis & Pickleball', text: 'Rated among the top tennis resorts in the world, the Punta Mita Tennis Club offers daily clinics, pickleball mixers, and a full pro shop.' },
-          { title: 'Fitness Center & Spa', text: 'A fully equipped fitness center with a personal trainer on-site, plus spa treatments at the Navi Spa inside Pacífico Beach Club — or in the comfort of your villa.' },
+          { title: 'Fitness Center & Spa', text: 'A fully equipped fitness center with a personal trainer on-site, plus spa treatments at the Navi Spa inside Pacífico Beach Club — or in the comfort of your home.' },
           { title: 'Punta Mita Pier', text: 'The launch point for sport fishing, boat charters, and dive trips — tenders shuttle guests out to deeper water for excursions across Banderas Bay and beyond.' },
           { title: 'Recreational Trails', text: 'Paved trails connect the Palm Court to the entrance gate, the St. Regis, and the Four Seasons — a scenic stretch for a run, walk, or bike ride around the peninsula.' },
         ],
@@ -272,8 +272,8 @@ const DESTINATIONS: Record<string, Destination> = {
       support: 'Properties here trade the golf-course quiet of Punta Mita for a livelier, walkable village: surf shops and seafood palapas along Avenida El Anclote, pangas leaving daily for the Marietas Islands, and a fishing-town pace that’s never needed a gate.',
     },
     insideSectionTitle: 'In the Village',
-    insideSectionIntro: 'Everything below sits just outside Punta Mita’s gates — open to everyone, not just villa guests.',
-    findVillaIntro: 'Every villa in this collection sits just outside the gates — filtered here by what matters most when choosing where to stay.',
+    insideSectionIntro: 'Everything below sits just outside Punta Mita’s gates — open to everyone, not just our guests.',
+    findVillaIntro: 'Every property in this collection sits just outside the gates — filtered here by what matters most when choosing where to stay.',
     insideGroups: [
       {
         label: 'Surf Breaks',
@@ -311,14 +311,14 @@ const DESTINATIONS: Record<string, Destination> = {
       { label: 'Best Time to Visit', value: 'Nov – Apr', sub: 'The dry season brings warm days, low humidity, and calm seas.' },
       { label: 'Whale Season', value: 'Dec – Mar', sub: 'Humpback whales migrate through Banderas Bay, peaking in January and February.' },
     ],
-    emptyNote: 'We’re adding our first Punta de Mita properties soon. In the meantime, our Punta Mita villas are a short drive away.',
+    emptyNote: 'We’re adding our first Punta de Mita properties soon. In the meantime, our Punta Mita properties are a short drive away.',
   },
   'puerto-vallarta': {
     slug: 'puerto-vallarta',
     eyebrow: 'Jalisco, Mexico',
     title: 'Puerto Vallarta',
-    heroTitlePrefix: 'Luxury Villa Rentals in',
-    metaTitle: 'Luxury Villa Rentals in Puerto Vallarta',
+    heroTitlePrefix: 'Luxury Villa & Condo Rentals in',
+    metaTitle: 'Luxury Villa & Condo Rentals in Puerto Vallarta',
     heroSub: 'A historic beach city on Banderas Bay — a mile of oceanfront boardwalk, four distinct neighborhoods, and a livelier pace than the private peninsula.',
     redesigned: true,
     whyStatement: {
@@ -327,7 +327,7 @@ const DESTINATIONS: Record<string, Destination> = {
     },
     insideSectionTitle: 'In the City',
     insideSectionIntro: 'Puerto Vallarta is a public city, not a private community — everything below is open to anyone.',
-    findVillaIntro: 'Every villa in this collection is in the city itself — filtered here by what matters most when choosing where to stay.',
+    findVillaIntro: 'Every property in this collection is in the city itself — filtered here by what matters most when choosing where to stay.',
     insideGroups: [
       {
         label: 'The Malecón',
@@ -403,7 +403,7 @@ const DESTINATIONS: Record<string, Destination> = {
       { label: 'Best Time to Visit', value: 'Nov – Apr', sub: 'The dry season brings warm days, low humidity, and calm seas.' },
       { label: 'Whale Season', value: 'Dec – Mar', sub: 'Humpback whales migrate through Banderas Bay, peaking in January and February.' },
     ],
-    emptyNote: 'We’re adding our first Puerto Vallarta properties soon. In the meantime, our Punta Mita villas are about 45 minutes away.',
+    emptyNote: 'We’re adding our first Puerto Vallarta properties soon. In the meantime, our Punta Mita properties are about 45 minutes away.',
   },
 }
 
@@ -558,7 +558,7 @@ export default async function DestinationPage({ params }: { params: Promise<Para
           )}
           <Link href="/villas?destination=punta-mita" className="bottom-cta-btn bcb-primary">
             <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
-            Browse Punta Mita Villas
+            Browse Punta Mita Properties
           </Link>
         </div>
       </div>
@@ -746,7 +746,7 @@ export default async function DestinationPage({ params }: { params: Promise<Para
             {findVillaTiles.length > 0 && (
               <div className="detail-section reveal">
                 <span className="sec-label">01</span>
-                <h2 className="sec-title">Villas to Match the Way You Travel</h2>
+                <h2 className="sec-title">Properties to Match the Way You Travel</h2>
                 <p className="dest-section-intro">{dest.findVillaIntro}</p>
                 <div className="dest-find-grid">
                   {findVillaTiles.map((t) => (
@@ -931,12 +931,12 @@ export default async function DestinationPage({ params }: { params: Promise<Para
           <div className="bottom-cta-inner">
             <div className="bottom-cta-text">
               <h3>Ready to experience <em>{dest.title}</em>?</h3>
-              <p>Browse our villas or reach out and we&rsquo;ll help you plan the right stay.</p>
+              <p>Browse our properties or reach out and we&rsquo;ll help you plan the right stay.</p>
             </div>
             <div className="bottom-cta-btns">
               <Link href="/villas" className="bottom-cta-btn bcb-primary">
                 <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                Browse all villas
+                Browse all properties
               </Link>
               <Link href="/contact" className="bottom-cta-btn bcb-secondary">
                 <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" /><polyline points="22,6 12,13 2,6" /></svg>

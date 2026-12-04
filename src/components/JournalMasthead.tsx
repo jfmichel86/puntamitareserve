@@ -25,7 +25,7 @@ export default function JournalMasthead({ post }: { post: JournalPostSummary }) 
       <div className="journal-masthead-head">
         <p className="pg-eyebrow">The Journal</p>
         <h1 className="pg-title">Stories &amp; <em>Guides</em></h1>
-        <p className="pg-sub">Destination guides, villa stories, and planning advice from our team on the ground in Mexico.</p>
+        <p className="pg-sub">Destination guides, property spotlights, and planning advice from our team on the ground in Mexico.</p>
       </div>
       <Link href={`/journal/${post.slug}`} className="journal-masthead-latest">
         <span className="journal-masthead-latest-tag">Latest &middot; {JOURNAL_CATEGORY_LABEL[post.category] || post.category}</span>

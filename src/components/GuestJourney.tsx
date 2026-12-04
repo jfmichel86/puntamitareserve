@@ -11,13 +11,13 @@ const JOURNEY = [
   {
     num: '01',
     title: 'Before You Arrive',
-    desc: 'Your concierge already knows your travel dates, your group, and your preferences — the villa is matched to you, not the other way around. A private chef, a stocked bar, an early check-in — arranged before you land.',
+    desc: 'Your concierge already knows your travel dates, your group, and your preferences — the property is matched to you, not the other way around. A private chef, a stocked bar, an early check-in — arranged before you land.',
     photo: '/images/about/journey-01-before-you-arrive.jpg',
   },
   {
     num: '02',
     title: 'Upon Arrival',
-    desc: 'A private transfer meets you at the airport. The villa is open, cooled, and stocked exactly as requested. Staff are introduced by name — not left for you to figure out.',
+    desc: 'A private transfer meets you at the airport. Your home is open, cooled, and stocked exactly as requested. Staff are introduced by name — not left for you to figure out.',
     photo: '/images/about/journey-02-upon-arrival.jpg',
     // Only this stage gets a taller crop — same source photo, just a
     // different box shape — so the sequence doesn't read as four
@@ -32,7 +32,7 @@ const JOURNEY = [
   },
   {
     num: '04',
-    title: 'Beyond the Villa',
+    title: 'Beyond the Property',
     desc: 'Relationships built over years get you the table that’s fully booked, the tee time that isn’t listed online, the excursion no one else can arrange. That network is yours the moment you book.',
     photo: '/images/about/journey-04-beyond-the-villa.jpg',
   },

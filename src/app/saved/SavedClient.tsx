@@ -849,7 +849,7 @@ export default function SavedClient({ properties }: { properties: Property[] }) 
                 <span className="inq-eyebrow">Inquiry sent</span>
                 <h3 className="inq-title inq-done-title">Thank you, {sentInfo.name}.</h3>
                 <p className="inq-done-text">
-                  {`Your inquiry for ${sentInfo.count === 1 ? '1 villa' : `${sentInfo.count} villas`} is with our team`}, and we&rsquo;ll be in touch within 24&nbsp;hours. We confirm availability and rates directly with each villa&rsquo;s owner, so some answers can take a little longer. We&rsquo;ll keep you updated as they come in.
+                  {`Your inquiry for ${sentInfo.count === 1 ? '1 property' : `${sentInfo.count} properties`} is with our team`}, and we&rsquo;ll be in touch within 24&nbsp;hours. We confirm availability and rates directly with each property&rsquo;s owner, so some answers can take a little longer. We&rsquo;ll keep you updated as they come in.
                 </p>
                 <p className="inq-done-note">A confirmation is on its way to {sentInfo.email}.</p>
                 <button className="inq-done-btn" type="button" onClick={closeInqModal}>Back to your wishlist</button>

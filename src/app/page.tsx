@@ -7,18 +7,18 @@ import WhyBookDirect from '@/components/WhyBookDirect'
 import Testimonials from '@/components/Testimonials'
 
 export const metadata: Metadata = {
-  title: 'Mexican Reserve | Luxury Villa Rentals in Punta Mita, Mexico',
+  title: 'Mexican Reserve | Luxury Villa & Condo Rentals in Punta Mita',
   description: 'Mexican Reserve curates Mexico’s finest luxury rentals, beginning in Punta Mita — private estates, oceanfront villas and condos inside the gates. Book directly with local experts who know every property.',
   alternates: { canonical: 'https://www.mexicanreserve.com/' },
   openGraph: {
-    title: 'Mexican Reserve | Luxury Villa Rentals in Punta Mita, Mexico',
+    title: 'Mexican Reserve | Luxury Villa & Condo Rentals in Punta Mita',
     description: 'Mexican Reserve curates Mexico’s finest luxury rentals, beginning in Punta Mita — private estates, oceanfront villas and condos inside the gates. Book directly with local experts who know every property.',
     url: 'https://www.mexicanreserve.com/',
     images: ['https://www.mexicanreserve.com/og-image-1.jpg'],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Mexican Reserve | Luxury Villa Rentals in Punta Mita, Mexico',
+    title: 'Mexican Reserve | Luxury Villa & Condo Rentals in Punta Mita',
     description: 'Mexican Reserve curates Mexico’s finest luxury rentals, beginning in Punta Mita — private estates, oceanfront villas and condos inside the gates. Book directly with local experts.',
   },
 }

@@ -132,7 +132,7 @@ export default async function DestinationsIndexPage() {
       <div className="dest-stat-strip">
         <div className="dest-stat-item"><b>3</b> Destinations</div>
         <span className="dest-stat-dot" aria-hidden="true" />
-        <div className="dest-stat-item"><b>{totalVillas}+</b> Private Villas</div>
+        <div className="dest-stat-item"><b>{totalVillas}+</b> Luxury Properties</div>
         <span className="dest-stat-dot" aria-hidden="true" />
         <div className="dest-stat-item">One Concierge Team, <b>24/7</b></div>
       </div>
@@ -184,7 +184,7 @@ export default async function DestinationsIndexPage() {
           explaining briefly why Mexican Reserve operates across three
           destinations instead of one. */}
       <div className="dest-narrative">
-        <blockquote>&ldquo;One local team, three coastlines — so wherever you land, the villa, the welcome, and the standard of service are exactly the same.&rdquo;</blockquote>
+        <blockquote>&ldquo;One local team, three coastlines — so wherever you land, the property, the welcome, and the standard of service are exactly the same.&rdquo;</blockquote>
         <cite>The Mexican Reserve Promise</cite>
       </div>
     </>

@@ -52,7 +52,7 @@ export default function PrivacyPolicyPage() {
           <h2 className="sec-title">How We Use Your Information</h2>
           <p className="legal-body-text">
             We use the information you provide to respond to inquiries, prepare quotes, arrange bookings, and, if
-            you opt in, send occasional emails about new villas, availability, and offers such as our welcome
+            you opt in, send occasional emails about new properties, availability, and offers such as our welcome
             discount. We do not use your information to make automated decisions about you, and we do not sell your
             personal information to third parties.
           </p>
@@ -73,7 +73,7 @@ export default function PrivacyPolicyPage() {
           <span className="sec-label">05</span>
           <h2 className="sec-title">Sharing Your Information</h2>
           <p className="legal-body-text">
-            We share booking details with the property owner or property manager of the villa you&rsquo;re
+            We share booking details with the owner or manager of the property you&rsquo;re
             reserving, solely to arrange and confirm your stay. We also rely on a few trusted service providers to run
             our business: Brevo (newsletter and email delivery), Google Workspace (business email), and Vercel
             (website hosting). They process your information only on our behalf and under their own security and
