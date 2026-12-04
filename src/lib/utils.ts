@@ -231,7 +231,7 @@ export type Activity = {
 // here is also the display order for the /journal category filter chips.
 export const JOURNAL_CATEGORIES: [string, string][] = [
   ['destination-guides', 'Destination Guides'],
-  ['villas-living', 'Villas & Living'],
+  ['villas-living', 'Properties & Living'],
   ['local-culture', 'Local Culture'],
   ['planning-tips', 'Planning & Tips'],
 ]
